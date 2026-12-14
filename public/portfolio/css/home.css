@@ -266,8 +266,8 @@
 .statcard{position:absolute;display:flex;flex-direction:column;gap:6px;padding:16px 16px 14px;background:#fff;color:var(--ink);border:6px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.3);transition:transform .5s cubic-bezier(.2,.8,.25,1.3)}
 .statcard big{font-size:clamp(30px,4vw,48px);line-height:1;color:var(--pink)}
 .sc-a{left:4%;top:8px;width:58%;transform:rotate(-4deg)}
-.sc-b{right:4%;top:70px;width:46%;transform:rotate(5deg)}
-.sc-c{left:18%;top:196px;width:42%;transform:rotate(2deg)}
+.sc-b{right:4%;top:104px;width:46%;transform:rotate(5deg)}
+.sc-c{left:12%;top:212px;width:42%;transform:rotate(2deg)}
 .statstack:hover .sc-a{transform:rotate(-7deg) translate(-12px,-6px)}
 .statstack:hover .sc-b{transform:rotate(8deg) translate(12px,4px)}
 .statstack:hover .sc-c{transform:rotate(4deg) translate(-4px,10px)}
