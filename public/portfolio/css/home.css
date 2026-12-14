@@ -328,3 +328,6 @@
 /* nine project tabs: 3 x 3 on desktop */
 .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:900px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* leave breathing room above the project tabs when jumping to #work from the header */
+#work{scroll-margin-top:44px}
