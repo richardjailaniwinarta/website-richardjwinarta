@@ -52,7 +52,7 @@
     portfolio: {
       eyebrow: "Portfolio",
       headline: "Work you can see for yourself.",
-      blurb: "Real examples: landing pages, lead generation, email marketing, and project management for clients.",
+      blurb: "Real examples for clients: landing pages, lead generation, email marketing, project management, competitor research, community, data and admin support.",
       cta: "View case studies",
       href: "/portfolio/#work",
       items: [
