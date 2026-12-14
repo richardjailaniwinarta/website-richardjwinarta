@@ -12,6 +12,9 @@
     { id: 'data', title: 'Data Analytics', lead: 'Clear numbers for better decisions.', bg: '#082c8c', fg: '#ffffff', tilt: '1.4deg',
       icon: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
       items: ['Data visualization', 'Data analysis', 'Reporting', 'Data cleaning', 'Business intelligence', 'Decision making'] },
+    { id: 'pm', title: 'Project Management', lead: 'Plans that end in finished projects.', bg: '#363641', fg: '#f0ebdf', tilt: '1deg',
+      icon: 'M4 5h16v14H4zM4 10h16M10 10v9',
+      items: ['Task management', 'Budget management', 'Quality assurance', 'Gantt and timeline tracking'] },
     { id: 'admin', title: 'Administrative Task', lead: 'Your day-to-day, handled.', bg: '#485d7c', fg: '#ffffff', tilt: '-0.8deg',
       icon: 'M5 4h14v17H5zM9 2h6v4H9zM8.5 11h7M8.5 15h4',
       items: ['Calendar or schedule management', 'Email management', 'File organization', 'Customer support', 'Assistance'] }

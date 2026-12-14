@@ -136,6 +136,14 @@
 .quote:before{content:"";position:absolute;top:-10px;left:28px;width:64px;height:20px;background:var(--tape);transform:rotate(-4deg)}
 .quote blockquote{margin:0 0 8px;font-family:"Gochi Hand",cursive;font-size:22px;line-height:29px}
 
+/* budget bars */
+.bars{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.bar{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 64px;align-items:center;gap:10px;font-size:13px;line-height:17px}
+.bar i{display:block;height:14px;background:rgba(255,255,255,.14)}
+.bar i:before{content:"";display:block;height:100%;width:var(--w);min-width:4px;background:var(--yellow);transform-origin:left;transition:transform .4s cubic-bezier(.2,.8,.25,1.4)}
+.bar:hover i:before{transform:scaleX(1.04)}
+.bar b{text-align:right;font-family:"Space Mono",monospace;font-size:12px;font-weight:700}
+
 /* closing */
 .cta{position:relative;padding:72px 32px 88px;text-align:center}
 .cta .hand{font-size:22px;color:var(--muted)}
@@ -167,6 +175,10 @@
   .jumpchip{width:100%;max-width:340px;justify-content:flex-start}
   .tl{grid-template-columns:minmax(0,1fr)}
   .meta{gap:8px}
+  .bar{grid-template-columns:minmax(0,1fr) 64px;row-gap:4px}
+  .bar span{grid-column:1}
+  .bar b{grid-column:2;grid-row:1}
+  .bar i{grid-column:1 / -1}
   .cta{padding:56px 16px 64px}
   .ctabtns .btn{width:100%;max-width:320px;justify-content:center}
   .callcard{transform:none}
@@ -182,3 +194,5 @@
   .jumpchip,.feat li,.feat li:before,.tlstep,.frame,.vtab,.pchip,.stepbtn,.stepbtn svg,.pillar,.step,.sl-tab,.wjstep{transition:none!important}
   .stepdetail,.sl-box,.scrollhint svg{animation:none!important}
 }
+
+.pmtitle{font-family:"Inter",system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1;text-shadow:5px 5px 0 var(--marker)}

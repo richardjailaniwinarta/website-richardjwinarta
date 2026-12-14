@@ -47,7 +47,7 @@
     portfolio: {
       eyebrow: "Portfolio",
       headline: "Hasil kerja yang bisa Anda lihat sendiri.",
-      blurb: "Contoh pekerjaan nyata: landing page, lead generation, dan email marketing untuk klien.",
+      blurb: "Contoh pekerjaan nyata: landing page, lead generation, email marketing, dan project management.",
       cta: "Lihat case study",
       href: "/portfolio/#work",
       items: [
