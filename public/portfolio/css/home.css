@@ -304,3 +304,23 @@
 }
 @media (hover:none){.cert:hover{transform:rotate(var(--r));box-shadow:0 2px 10px rgba(0,0,0,.14)}}
 @media (prefers-reduced-motion:reduce){.cert,.statcard{transition:none!important}}
+
+/* project tabs: a tidy 4 x 2 card grid instead of overlapping folder tabs */
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:stretch;margin-bottom:14px}
+.tabs .tab{height:auto;min-height:66px;margin:0;padding:12px 14px 12px 16px;display:flex;align-items:center;gap:12px;text-align:left;clip-path:none;background:#fff;color:var(--ink);border:1.5px solid var(--ink);border-left:8px solid var(--tb);box-shadow:3px 3px 0 rgba(54,54,65,.18);transition:transform .25s cubic-bezier(.2,.8,.25,1.4),box-shadow .25s,background .2s,color .2s}
+.tabs .tab:hover{filter:none;transform:translateY(-3px);box-shadow:5px 5px 0 var(--ink)}
+.tabs .tab[aria-selected="true"]{height:auto;min-height:66px;background:var(--tb);color:var(--tf);border-color:var(--ink);transform:translateY(-3px);box-shadow:5px 5px 0 var(--ink)}
+.tabs .tab:focus-visible{outline:3px solid var(--marker);outline-offset:3px}
+.tab .tn{flex-shrink:0;font-family:"Silkscreen",monospace;font-size:18px;line-height:1;color:var(--ink);opacity:.55}
+.tabs .tab[aria-selected="true"] .tn{color:var(--tf);opacity:.8}
+.tab .tl{font-family:"Inter",system-ui,sans-serif;font-size:15px;line-height:19px;font-weight:600;letter-spacing:0;text-transform:none}
+@media (max-width:900px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+  .tabs{flex-wrap:initial;gap:8px}
+  .tabs .tab{flex:none;min-height:60px;padding:10px 10px 10px 12px;gap:8px;line-height:inherit;letter-spacing:0;border-left-width:6px}
+  .tabs .tab[aria-selected="true"]{min-height:60px}
+  .tab .tn{font-size:14px}
+  .tab .tl{font-size:13px;line-height:17px}
+}
+@media (hover:none){.tabs .tab:hover{transform:none;box-shadow:3px 3px 0 rgba(54,54,65,.18)}.tabs .tab[aria-selected="true"]:hover{transform:translateY(-3px);box-shadow:5px 5px 0 var(--ink)}}
+@media (prefers-reduced-motion:reduce){.tabs .tab{transition:none!important}}
