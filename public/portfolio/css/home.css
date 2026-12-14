@@ -331,3 +331,7 @@
 
 /* leave breathing room above the project tabs when jumping to #work from the header */
 #work{scroll-margin-top:44px}
+
+/* big numbers: a clean sans-serif instead of the pixel font (its % and # glyphs read badly at this size) */
+.statcard big{font-family:"Inter",system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;font-size:clamp(32px,4vw,46px);line-height:1.05;color:var(--pink)}
+.statcard .label{color:var(--muted)}
