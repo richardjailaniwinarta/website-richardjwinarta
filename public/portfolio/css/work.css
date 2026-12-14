@@ -272,3 +272,38 @@
 @media (max-width:640px){.plan{grid-template-columns:minmax(0,1fr)}}
 @media (hover:none){.plancard:hover{transform:none}}
 @media (prefers-reduced-motion:reduce){.plancard{transition:none!important}}
+
+/* advisor leaderboard + weekly rating heat table */
+.lbscreen{background:#fff;padding:14px;color:var(--ink)}
+.lb{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.lbrow,.lbhead{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(0,1.6fr) 74px;align-items:center;gap:10px;padding:9px 10px}
+.lbhead{padding-top:0;padding-bottom:2px;color:var(--muted)}
+.lbhead .tt{text-align:right}
+.lbrow{background:var(--paper);font-size:14px;line-height:20px}
+.lbrow .rk{font-size:16px;color:var(--muted)}
+.lbrow .sc,.lbhead .sc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;text-align:center}
+.lbrow .sc i{font-style:normal;font-family:"Space Mono",ui-monospace,monospace;font-size:13px}
+.lbhead .sc i{font-style:normal;font-size:9px;line-height:12px}
+.lbrow .tt{text-align:right;font-family:"Space Mono",ui-monospace,monospace;font-size:14px}
+.lbrow.me{background:var(--yellow);box-shadow:3px 3px 0 var(--ink);position:relative}
+.lbrow.me .rk{color:var(--ink)}
+.lbrow.me .who b{font-weight:800;font-size:16px}
+.blur{filter:blur(5px);user-select:none;color:var(--muted)}
+.proofimg{display:block;width:100%;height:auto;margin-top:14px;border:1.5px solid var(--line)}
+.heat{display:flex;flex-direction:column;gap:6px}
+.hrow{display:grid;grid-template-columns:78px repeat(4,minmax(0,1fr));gap:6px;align-items:stretch}
+.hrow.hh{color:var(--yellow);text-align:center}
+.hrow.hh span{font-size:10px}
+.hb{display:flex;align-items:center;color:var(--yellow)}
+.hc{display:grid;place-items:center;min-height:46px;color:var(--ink);background:rgba(253,188,67,calc(.28 + var(--h) * .72));transition:transform .3s cubic-bezier(.2,.8,.25,1.6)}
+.hc:hover{transform:translateY(-4px)}
+.hc b{font-family:"Space Mono",ui-monospace,monospace;font-size:15px}
+@media (max-width:640px){
+  .lbrow,.lbhead{grid-template-columns:26px minmax(0,1fr) 62px;gap:8px}
+  .lbrow .sc,.lbhead .sc{display:none}
+  .lbscreen{padding:10px}
+  .hrow{grid-template-columns:58px repeat(4,minmax(0,1fr));gap:4px}
+  .hc b{font-size:12px}
+}
+@media (hover:none){.hc:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){.hc{transition:none!important}}

@@ -324,3 +324,7 @@
 }
 @media (hover:none){.tabs .tab:hover{transform:none;box-shadow:3px 3px 0 rgba(54,54,65,.18)}.tabs .tab[aria-selected="true"]:hover{transform:translateY(-3px);box-shadow:5px 5px 0 var(--ink)}}
 @media (prefers-reduced-motion:reduce){.tabs .tab{transition:none!important}}
+
+/* nine project tabs: 3 x 3 on desktop */
+.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:900px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
