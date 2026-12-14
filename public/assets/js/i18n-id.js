@@ -1024,6 +1024,7 @@ window.RJW_ID = {
 [`122 students · 9.8 student rating`]: `122 siswa · rating siswa 9,8`,
 [`View advisor work`]: `Lihat hasil advisor`,
 [`Best Student Advisor`]: `Student Advisor Terbaik`,
+[`Student Advisor, 3 batches in a row`]: `Student Advisor, 3 batch berturut-turut`,
 [`Best score, batch 35`]: `Skor terbaik, batch 35`,
 [`Student rating /10`]: `Rating siswa /10`,
 [`see the ranking →`]: `lihat peringkatnya →`,
